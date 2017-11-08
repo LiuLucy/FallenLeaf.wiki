@@ -9,4 +9,21 @@
      落葉歸根
 遊戲畫面：
 
-![](https://i2.kknews.cc/SIG=1t9180s/19so0000p30r1osr9451.jpg)
+https://raw.githubusercontent.com/LiuLucy/FallenLeaf/master/Assets/Image/%E8%83%8C%E6%99%AF.png
+系統需求:
+
+     Android/IOS
+
+流程與介面:
+
+場景地圖:
+
+角色介紹:
+
+系統設定:
+
+裝備設定:
+
+障礙物設定:
+
+音樂曲目:
