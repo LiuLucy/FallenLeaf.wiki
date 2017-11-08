@@ -9,7 +9,7 @@
      落葉歸根
 遊戲畫面：
 
-https://raw.githubusercontent.com/LiuLucy/FallenLeaf/master/Assets/Image/%E8%83%8C%E6%99%AF.png
+https://raw.githubusercontent.com/LiuLucy/FallenLeaf/master/Assets/Image/背景.png
 
 系統需求:
 
