@@ -16,6 +16,21 @@
      Android/IOS
 流程與介面:
 
+     st=>start: Start :>https://amwiki.xf09.net[blank]
+e=>end: End :>https://amwiki.xf09.net[blank]
+op1=>operation: My Operation
+op2=>operation: Stuff
+sub1=>subroutine: My Subroutine
+cond=>condition: Yes or No? :>https://amwiki.xf09.net[blank]
+c2=>condition: Good idea
+io=>inputoutput: catch something...
+
+st->op1(right)->cond
+cond(yes, right)->c2
+cond(no)->sub1(left)->op1
+c2(yes)->io->e
+c2(no)->op2->e
+
 場景地圖:
 
 角色介紹:
