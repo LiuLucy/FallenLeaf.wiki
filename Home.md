@@ -16,7 +16,8 @@
      Android/IOS
 流程與介面:
 
-     st=>start: Start :>https://amwiki.xf09.net[blank]
+```flow
+st=>start: Start :>https://amwiki.xf09.net[blank]
 e=>end: End :>https://amwiki.xf09.net[blank]
 op1=>operation: My Operation
 op2=>operation: Stuff
@@ -30,6 +31,7 @@ cond(yes, right)->c2
 cond(no)->sub1(left)->op1
 c2(yes)->io->e
 c2(no)->op2->e
+```
 
 場景地圖:
 
